@@ -1,0 +1,4 @@
+name: Medina Heritage
+runtime: node20.x
+handler: .output/server/index.mjs
+staticDir: .output/public

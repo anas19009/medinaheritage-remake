@@ -1,0 +1,18 @@
+{
+  "name": "medinaheritage-remake",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxi dev",
+    "build": "nuxi build",
+    "preview": "nuxi preview",
+    "generate": "nuxi generate",
+    "start": "node .output/server/index.mjs"
+  },
+  "devDependencies": {
+    "nuxt": "^3.8.0"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2"
+  }
+}
